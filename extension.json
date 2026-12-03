@@ -17,7 +17,7 @@
 		"MediaWiki\\Extension\\LDAPAuthentication2\\Tests\\": "tests/phpunit/"
 	},
 	"requires": {
-		"MediaWiki": ">= 1.43.0",
+		"MediaWiki": ">= 1.47.0",
 		"extensions": {
 			"LDAPProvider": "4.*",
 			"PluggableAuth": "7.*"
