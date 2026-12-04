@@ -20,7 +20,7 @@ class ReorderLoginFieldsTest extends TestCase {
 		$this->assertEquals( $expected, $inputLoginFields );
 	}
 
-	public function provideLoginFields() {
+	public static function provideLoginFields() {
 		return [
 			[
 				[
